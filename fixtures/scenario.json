@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-12-06T02:41:17Z",
+  "workers": [
+    {
+      "id": "minion-01",
+      "status": "running",
+      "last_heartbeat_at": "2026-12-06T02:41:47Z",
+      "token_used": 42000,
+      "token_budget": 100000,
+      "errors_5m": 0,
+      "requests_5m": 120,
+      "latency_ms_p95": 180
+    },
+    {
+      "id": "minion-02",
+      "status": "running",
+      "last_heartbeat_at": "2026-12-06T02:31:17Z",
+      "token_used": 91000,
+      "token_budget": 100000,
+      "errors_5m": 5,
+      "requests_5m": 20,
+      "latency_ms_p95": 1450,
+      "last_error": "TurnTimeoutError: Turn execution timed out after 90.00 seconds"
+    },
+    {
+      "id": "minion-03",
+      "status": "running",
+      "last_heartbeat_at": "2026-12-06T02:42:02Z",
+      "token_used": 85000,
+      "token_budget": 100000,
+      "errors_5m": 1,
+      "requests_5m": 40,
+      "latency_ms_p95": 320
+    }
+  ],
+  "runs": [
+    {
+      "id": "run-42",
+      "worker": "minion-02",
+      "timed_out": true,
+      "error": "brain.tool_transcript.recovery_failed / ProgrammingError"
+    }
+  ]
+}
